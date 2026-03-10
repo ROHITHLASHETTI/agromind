@@ -1,0 +1,54 @@
+﻿[36mvite v6.0.7 [32mbuilding for production...[36m[39m
+[32mΓ£ô[39m 0 modules transformed.
+node.exe : 
+[31mx[39m Build 
+failed in 11ms
+At line:1 char:1
++ & "C:\Program Files\
+nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: ([31mx[39   
+ m Build failed in    
+ 11ms:String) [],     
+RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+[31merror during 
+build:
+[31mCould not 
+resolve entry module 
+"index.html".[31m
+    at getRollupError 
+(file:///C:/Users/span
+d/AppData/Roaming/npm/
+node_modules/vite/node
+_modules/rollup/dist/e
+s/shared/parseAst.js:3
+96:41)
+    at error (file:///
+C:/Users/spand/AppData
+/Roaming/npm/node_modu
+les/vite/node_modules/
+rollup/dist/es/shared/
+parseAst.js:392:42)
+    at ModuleLoader.lo
+adEntryModule (file://
+/C:/Users/spand/AppDat
+a/Roaming/npm/node_mod
+ules/vite/node_modules
+/rollup/dist/es/shared
+/node-entry.js:20233:2
+0)
+    at async 
+Promise.all (index 
+0)[39m
